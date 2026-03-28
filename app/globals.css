@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-zinc-900 rounded-2xl border border-zinc-800 shadow-lg;
+  }
+  
+  .btn-primary {
+    @apply w-full bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white font-semibold py-4 rounded-xl transition-all duration-200 active:scale-[0.98];
+  }
+  
+  .btn-secondary {
+    @apply w-full bg-zinc-800 hover:bg-zinc-700 active:bg-zinc-600 text-white font-semibold py-4 rounded-xl transition-all duration-200 active:scale-[0.98];
+  }
+  
+  .checkbox-item {
+    @apply flex items-center gap-4 p-4 bg-zinc-800 rounded-xl cursor-pointer hover:bg-zinc-700 transition-all duration-200 active:scale-[0.98];
+  }
+  
+  .checkbox-item.completed {
+    @apply bg-green-900/30 border border-green-800;
+  }
+}
